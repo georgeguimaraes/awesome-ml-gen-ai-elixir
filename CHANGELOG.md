@@ -2,6 +2,14 @@
 
 Releases before 7.0.0 were tagged by hand as v1 through v7. From 7.0.0 on, releases are cut by release-please from the commit history.
 
+## [7.1.1](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir/compare/v7.1.0...v7.1.1) (2026-12-18)
+
+
+### Maintenance
+
+* **ci:** Pin GitHub Actions to commit SHAs ([daaab81](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir/commit/daaab811f4569cb5a37b2b63d1683f7de25cb355))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#15](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir/issues/15)) ([43e687d](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir/commit/43e687dca752f064009dcc27daf19595bd718c6c))
+
 ## [7.1.0](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir/compare/v7.0.0...v7.1.0) (2026-09-16)
 
 
