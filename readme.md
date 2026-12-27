@@ -244,4 +244,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ## License
 
-This project is licensed under the [CC0 License](LICENSE.md). Feel free to use, share, and adapt the content.
+This project is licensed under the [CC0 License](license.md). Feel free to use, share, and adapt the content.
